@@ -1,0 +1,34 @@
+/* Design tokens from the Figma file "Poll App Design" (color styles + typography). */
+
+:root {
+  /* Colors (Figma color styles) */
+  --color-primary-purple: #35273a;
+  --color-primary-orange: #ffb770;
+  --color-secondary-orange: #ffcfa1;
+  --color-bg-card: #faf5fe;
+  --color-page: #fefdff;
+  --color-text-dark: #221227;
+  --color-text-light: #fefdff;
+
+  /* Fonts */
+  --font-display: 'Nerko One', cursive;
+  --font-body: 'Mulish', sans-serif;
+  --font-button: 'Nokora', sans-serif;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Radii */
+  --radius-button: 10px;
+  --radius-card: 24px;
+  --radius-highlight: 80px;
+
+  /* Layout */
+  --content-width: 1440px;
+}
