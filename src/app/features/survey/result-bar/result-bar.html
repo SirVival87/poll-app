@@ -1,1 +1,15 @@
-<p>result-bar works!</p>
+<div class="result-bar">
+  <span class="result-bar__letter">A</span>
+  <!-- Later: [style.width.%]="percent()" on the fill, aria-valuenow bound as well. -->
+  <div
+    class="result-bar__track"
+    role="progressbar"
+    aria-label="Answer A"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="27"
+  >
+    <div class="result-bar__fill"></div>
+  </div>
+  <span class="result-bar__percent">27%</span>
+</div>

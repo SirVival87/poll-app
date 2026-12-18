@@ -1,1 +1,31 @@
-<p>category-filter works!</p>
+<div class="category-filter">
+  <button
+    type="button"
+    class="category-filter__toggle"
+    aria-haspopup="true"
+    aria-expanded="false"
+    aria-controls="category-menu"
+  >
+    Sort by categories
+    <img src="img/icons/arrow-down.svg" alt="" width="12" height="12" />
+  </button>
+
+  <!-- Later: only rendered while the dropdown is open. -->
+  <ul id="category-menu" class="category-filter__menu">
+    <li><button type="button" class="category-filter__option">All Surveys</button></li>
+    <li><button type="button" class="category-filter__option">Team Activities</button></li>
+    <li><button type="button" class="category-filter__option">Health &amp; Wellness</button></li>
+    <li>
+      <button type="button" class="category-filter__option">Gaming &amp; Entertainment</button>
+    </li>
+    <li>
+      <button type="button" class="category-filter__option">Education &amp; Learning</button>
+    </li>
+    <li>
+      <button type="button" class="category-filter__option">Lifestyle &amp; Preferences</button>
+    </li>
+    <li>
+      <button type="button" class="category-filter__option">Technology &amp; Innovation</button>
+    </li>
+  </ul>
+</div>

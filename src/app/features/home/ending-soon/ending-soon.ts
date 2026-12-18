@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { HighlightCard } from '../../../shared/components/highlight-card/highlight-card';
 
 @Component({
-  imports: [],
+  imports: [HighlightCard],
   selector: 'app-ending-soon',
   styleUrl: './ending-soon.scss',
   templateUrl: './ending-soon.html',

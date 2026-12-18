@@ -1,1 +1,17 @@
-<p>survey-overview works!</p>
+<div class="survey-overview">
+  <div class="survey-overview__controls">
+    <app-survey-tabs />
+    <app-category-filter />
+  </div>
+
+  <!-- Placeholder items: later one item per survey from SurveyStore.visibleSurveys. -->
+  <ul id="survey-list" class="survey-overview__list" role="tabpanel">
+    <li><app-survey-list-item /></li>
+    <li><app-survey-list-item /></li>
+    <li><app-survey-list-item /></li>
+    <li><app-survey-list-item /></li>
+  </ul>
+
+  <!-- Later: only when the filtered list is empty. -->
+  <p class="survey-overview__empty">No surveys in this category yet.</p>
+</div>

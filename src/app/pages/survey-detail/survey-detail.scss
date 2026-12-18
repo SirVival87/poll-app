@@ -1,0 +1,48 @@
+@use 'breakpoints' as bp;
+
+.survey-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 700px) minmax(0, 320px);
+  justify-content: center;
+  align-items: start;
+  gap: var(--space-8);
+  max-width: var(--content-width);
+  margin-inline: auto;
+  padding: var(--space-12) var(--page-padding);
+
+  @include bp.tablet {
+    grid-template-columns: 1fr;
+  }
+}
+
+.survey-detail__vote {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  padding: var(--space-8) var(--space-6);
+  border-radius: 0 100px 0 0;
+  background-color: var(--color-bg-card);
+  animation: slide-up 500ms ease both;
+}
+
+.survey-detail__questions {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-8) var(--space-6);
+
+  @include bp.mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.survey-detail__submit {
+  align-self: flex-end;
+}
+
+.survey-detail__results {
+  padding-top: var(--space-12);
+
+  @include bp.tablet {
+    padding-top: 0;
+  }
+}

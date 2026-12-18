@@ -9,6 +9,11 @@
   --color-page: #fefdff;
   --color-text-dark: #221227;
   --color-text-light: #fefdff;
+  --color-orange-soft: #ffe3c7;
+  --color-purple-soft: #6b5262;
+  --color-purple-card: #4a3a50;
+  --color-track: #ececec;
+  --color-error: #ff8a80;
 
   /* Fonts */
   --font-display: 'Nerko One', cursive;
@@ -31,4 +36,5 @@
 
   /* Layout */
   --content-width: 1440px;
+  --page-padding: clamp(16px, 7.5vw, 110px);
 }

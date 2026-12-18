@@ -1,1 +1,20 @@
-<p>survey-results works!</p>
+<div class="survey-results">
+  <h2 class="survey-results__title">
+    Survey results <span class="survey-results__live">LIVE</span>
+  </h2>
+
+  <!-- Placeholder: later one block per question, one bar per answer. -->
+  <ol class="survey-results__questions">
+    <li class="survey-results__question">
+      <h3 class="survey-results__question-title">1. Which date would work best for you?</h3>
+      <ul class="survey-results__bars">
+        <li><app-result-bar /></li>
+        <li><app-result-bar /></li>
+        <li><app-result-bar /></li>
+      </ul>
+    </li>
+  </ol>
+
+  <!-- Later: only while no votes exist ("Single survey view – no results yet"). -->
+  <p class="survey-results__empty">No results yet – be the first to vote!</p>
+</div>

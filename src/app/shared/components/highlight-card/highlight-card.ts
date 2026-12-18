@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { DeadlineBadge } from '../deadline-badge/deadline-badge';
 
 @Component({
-  imports: [],
+  imports: [DeadlineBadge],
   selector: 'app-highlight-card',
   styleUrl: './highlight-card.scss',
   templateUrl: './highlight-card.html',

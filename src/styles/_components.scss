@@ -1,0 +1,144 @@
+@use 'breakpoints' as bp;
+
+/* Shared building blocks used in several components: buttons, form fields, helpers. */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border: none;
+  border-radius: var(--radius-button);
+  font-family: var(--font-button);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-text-dark);
+  white-space: nowrap;
+  transition:
+    background-color 200ms ease,
+    transform 200ms ease;
+
+  img {
+    width: 0;
+    opacity: 0;
+    transition:
+      width 200ms ease,
+      opacity 200ms ease;
+  }
+
+  @include bp.hover {
+    transform: translateY(-2px);
+
+    img {
+      width: 20px;
+      opacity: 1;
+    }
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--color-primary-orange);
+    outline-offset: 3px;
+  }
+
+  &:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+    transform: none;
+  }
+}
+
+.btn--primary {
+  background-color: var(--color-secondary-orange);
+}
+
+.btn--secondary {
+  background-color: var(--color-orange-soft);
+}
+
+.btn--tertiary {
+  background-color: var(--color-purple-soft);
+  color: var(--color-text-light);
+
+  img {
+    width: auto;
+    opacity: 1;
+  }
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  transition: background-color 200ms ease;
+
+  @include bp.hover {
+    background-color: var(--color-purple-soft);
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.field__label {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text-light);
+}
+
+.field__optional {
+  font-weight: 400;
+}
+
+.field__required {
+  color: var(--color-primary-orange);
+}
+
+.field__row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.field__row--top {
+  align-items: flex-start;
+}
+
+.field__input {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  color: var(--color-text-dark);
+  background-color: var(--color-page);
+  resize: vertical;
+
+  &:focus-visible {
+    outline: none;
+    border-color: var(--color-primary-orange);
+  }
+}
+
+.field__error {
+  font-size: 14px;
+  color: var(--color-error);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

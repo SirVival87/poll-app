@@ -1,1 +1,48 @@
-<p>question-editor works!</p>
+<!-- Placeholder ids: later built from the question index so several editors stay unique. -->
+<fieldset class="question-editor">
+  <legend class="question-editor__legend">
+    1. Question <span class="field__required" aria-hidden="true">*</span>
+  </legend>
+  <div class="field__row">
+    <input
+      class="field__input"
+      type="text"
+      aria-label="Question 1"
+      placeholder="Which date would work best for you?"
+      required
+    />
+    <button type="button" class="icon-button" aria-label="Delete question 1">
+      <img src="img/icons/delete.svg" alt="" width="16" height="16" />
+    </button>
+  </div>
+
+  <div class="question-editor__answers-head">
+    <span class="question-editor__answers-title">Answers</span>
+    <label class="question-editor__multiple">
+      <input type="checkbox" />
+      Allow multiple answers.
+    </label>
+  </div>
+
+  <ol class="question-editor__answers">
+    <li class="question-editor__answer">
+      <label class="question-editor__letter" for="question-1-answer-a">A.</label>
+      <input id="question-1-answer-a" class="field__input" type="text" required />
+      <button type="button" class="icon-button" aria-label="Delete answer A">
+        <img src="img/icons/delete.svg" alt="" width="16" height="16" />
+      </button>
+    </li>
+    <li class="question-editor__answer">
+      <label class="question-editor__letter" for="question-1-answer-b">B.</label>
+      <input id="question-1-answer-b" class="field__input" type="text" required />
+      <button type="button" class="icon-button" aria-label="Delete answer B">
+        <img src="img/icons/delete.svg" alt="" width="16" height="16" />
+      </button>
+    </li>
+  </ol>
+
+  <button type="button" class="question-editor__add">
+    Add answer
+    <img src="img/icons/add-light.svg" alt="" width="14" height="14" />
+  </button>
+</fieldset>

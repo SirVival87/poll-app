@@ -1,8 +1,17 @@
 <div class="survey-detail">
   <article class="survey-detail__vote">
     <app-survey-info />
-    <app-question-vote />
+
+    <!-- Placeholder questions: later one per question of the survey. -->
+    <div class="survey-detail__questions">
+      <app-question-vote />
+      <app-question-vote />
+    </div>
+
+    <!-- Later: disabled for past surveys or when already voted. -->
+    <button type="button" class="btn btn--secondary survey-detail__submit">Complete survey</button>
   </article>
+
   <aside class="survey-detail__results">
     <app-survey-results />
   </aside>

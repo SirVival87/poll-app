@@ -1,1 +1,30 @@
-<p>question-vote works!</p>
+<fieldset class="question-vote">
+  <legend class="question-vote__question">1. Which date would work best for you?</legend>
+  <!-- Later: only when allow_multiple is true. -->
+  <p class="question-vote__hint">More than one answer is possible.</p>
+
+  <!-- Placeholder answers. Later: type="radio" when only one answer is allowed. -->
+  <ul class="question-vote__answers">
+    <li>
+      <label class="question-vote__answer">
+        <input type="checkbox" name="question-1" />
+        <span class="question-vote__letter">A.</span>
+        19.09.2025, Friday
+      </label>
+    </li>
+    <li>
+      <label class="question-vote__answer">
+        <input type="checkbox" name="question-1" />
+        <span class="question-vote__letter">B.</span>
+        10.10.2025, Friday
+      </label>
+    </li>
+    <li>
+      <label class="question-vote__answer">
+        <input type="checkbox" name="question-1" />
+        <span class="question-vote__letter">C.</span>
+        11.10.2025, Saturday
+      </label>
+    </li>
+  </ul>
+</fieldset>

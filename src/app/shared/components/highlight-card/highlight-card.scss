@@ -1,0 +1,37 @@
+@use 'breakpoints' as bp;
+
+.highlight-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  height: 100%;
+  min-height: 300px;
+  padding: var(--space-6);
+  border-radius: 0 var(--radius-highlight) 0 0;
+  color: var(--color-text-dark);
+  background-color: var(--color-bg-card);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 200ms ease;
+
+  @include bp.hover {
+    transform: translateY(-6px);
+  }
+
+  &:focus-visible {
+    outline: 3px solid var(--color-primary-orange);
+    outline-offset: 4px;
+  }
+}
+
+.highlight-card__category {
+  margin-top: var(--space-8);
+  font-size: 14px;
+}
+
+.highlight-card__title {
+  flex-grow: 1;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.1;
+}

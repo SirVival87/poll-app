@@ -2,3 +2,9 @@
 @use './styles/tokens';
 @use './styles/reset';
 @use './styles/animations';
+@use './styles/components';
+
+/* The home page sits on purple, the detail page on white (Figma). */
+body:has(app-home) {
+  background-color: var(--color-primary-purple);
+}

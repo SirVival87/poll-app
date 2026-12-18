@@ -1,0 +1,13 @@
+:host {
+  display: inline-block;
+}
+
+.deadline-badge {
+  display: inline-block;
+  padding: var(--space-1) var(--space-2);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  background-color: var(--color-secondary-orange);
+}
