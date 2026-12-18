@@ -16,23 +16,3 @@
     outline-offset: 4px;
   }
 }
-
-.header__logo-img--purple,
-.header__create {
-  display: none;
-}
-
-/* Temporary until isDetailPage() exists: switch by the page that is shown. */
-:host-context(body:has(app-survey-detail)) {
-  .header__logo-img--orange {
-    display: none;
-  }
-
-  .header__logo-img--purple {
-    display: block;
-  }
-
-  .header__create {
-    display: inline-flex;
-  }
-}
